@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #0f2a66, #3c6df0);
+  color: white;
+}
+
+.top-carousel {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px;
+  background: rgba(0,0,0,0.3);
+}
+
+.main-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.card {
+  min-width: 260px;
+  background: white;
+  color: #1c2b5a;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.bottom-carousel {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px;
+  background: rgba(0,0,0,0.3);
+}
+
+.menu-item {
+  min-width: 80px;
+  text-align: center;
+  cursor: pointer;
+}
